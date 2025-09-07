@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>ESP32C3 BLE 文件管理器</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <main class="card">
+    <h1>ESP32-C3 Web Bluetooth 文件管理器</h1>
+
+    <section>
+      <button id="btnScan">扫描/连接设备</button>
+      <span id="devName" class="muted">未连接</span>
+    </section>
+
+    <section>
+      <h2>文件上传</h2>
+      <input type="file" id="fileInput" accept="image/*,.bin,.dat,.txt,.png,.jpg,.jpeg,.bmp"/>
+      <div class="row">
+        <label>分片大小(Byte)：<input id="chunkSize" type="number" value="160" min="20" max="512"></label>
+        <label>文件名(设备保存)：<input id="saveName" type="text" placeholder="留空则用原文件名"></label>
+      </div>
+      <button id="btnUpload" disabled>上传文件</button>
+    </section>
+
+    <section>
+    <h2>SD 卡文件管理</h2>
+    <div class="row">
+        <button id="btnRefresh" disabled>刷新列表</button>
+        <button id="btnUp" disabled>返回上级</button>
+    </div>
+    <div id="fileListContainer" class="mono">
+        <ul id="fileList"></ul>
+    </div>
+    </section>
+
+
+    <section>
+      <h2>操作日志</h2>
+      <progress id="progress" value="0" max="100"></progress>
+      <div id="status" class="mono"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

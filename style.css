@@ -1,0 +1,71 @@
+:root { font-family: system-ui, Arial, sans-serif; }
+body { margin: 0; padding: 24px; background:#f6f7f9; }
+.card { max-width: 680px; margin: 0 auto; background:#fff; padding:24px; border-radius:16px; box-shadow:0 10px 30px rgba(0,0,0,.06); }
+h1 { margin-top:0; font-size:22px; }
+h2 { font-size: 18px; border-bottom: 1px solid #eee; padding-bottom: 8px; margin-bottom: 12px; }
+section { margin:24px 0; }
+button { padding:10px 16px; border:0; border-radius:10px; background:#1f6feb; color:#fff; cursor:pointer; }
+button[disabled]{ opacity:.5; cursor:not-allowed; }
+.muted { color:#666; margin-left:12px; }
+.row { display:flex; gap:16px; flex-wrap:wrap; margin:10px 0; }
+input[type="text"], input[type="number"] { padding:8px 10px; border-radius:8px; border:1px solid #ddd; }
+progress { width:100%; height:18px; }
+.mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; white-space: pre-wrap; }
+
+/* ADDED: Styles for File Manager */
+#fileListContainer {
+  margin-top: 10px;
+  padding: 10px;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  min-height: 50px;
+  max-height: 300px;
+  overflow-y: auto;
+  background: #fafafa;
+}
+
+#fileList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#fileList li {
+  padding: 8px 4px;
+  border-bottom: 1px solid #f0f0f0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  white-space: normal;
+  word-break: break-all;
+}
+#fileList li:last-child {
+  border-bottom: none;
+}
+
+#fileList .file-info {
+  flex-grow: 1;
+}
+
+#fileList .file-size {
+  color: #888;
+  font-size: 0.9em;
+  margin-left: 1em;
+}
+
+#fileList .file-actions {
+  white-space: nowrap;
+}
+
+#fileList .file-actions button {
+  padding: 4px 8px;
+  font-size: 0.8em;
+  margin-left: 8px;
+  border-radius: 6px;
+  background: #e0e0e0;
+  color: #333;
+}
+#fileList .file-actions button.delete {
+  background: #fbebee;
+  color: #c53030;
+}
